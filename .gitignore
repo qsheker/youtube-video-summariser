@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+app/service/local/tokenizer.json
+app/service/local/tokenizer_config.json
