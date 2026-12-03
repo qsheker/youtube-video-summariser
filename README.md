@@ -2,6 +2,16 @@
 
 A FastAPI service that turns a YouTube URL into a short Russian summary with timestamps. It fetches the video's captions, keeps the start time of each segment, and sends the timestamped transcript to the DeepSeek `deepseek-flash` model.
 
+## Swagger demo
+
+**Request.** Paste a YouTube URL into `POST /api/videos/summary` and select **Execute**.
+
+![Swagger UI with the summary endpoint open and a YouTube URL entered in the JSON request body](docs/screenshots/swagger-request.png)
+
+**Response.** The live request returned `200 OK` with a Russian summary and timestamp ranges in the `summary` field.
+
+![Swagger UI showing the HTTP 200 JSON response with a Russian summary and timestamp ranges](docs/screenshots/swagger-response.png)
+
 ## Run locally
 
 Use Python 3.12 and a DeepSeek API key. The service needs network access to YouTube and DeepSeek. Run these commands from the project directory.
